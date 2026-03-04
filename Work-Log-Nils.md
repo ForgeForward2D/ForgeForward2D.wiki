@@ -3,3 +3,7 @@
 
 ### 03.03.2026
 2h: Watch and try out tutorials on inventory creation, Added first scripts to add items to inventory (no items yet to collect)
+
+### 04.03.2026
+
+3h: Cleaned up code, added event listener and itemType/itemTypeRepository, added logic to show icon and counter with max. Stack Size
