@@ -1,5 +1,12 @@
 ### 27.02.2026
-3h: Research on Unity, Planning, Creating the blog (try and error with Docusaurus and Decision to stick with GitHub Wiki)
+3h: Research on Unity, Planning, Creating the blog (try and error with Docusaurus -> decision to stick with GitHub Wiki)
 
 ### 01.03.2026
 1h: Unity Tutorial, playing around a bit, learning session
+
+### 04.03.2026
+1h: Putting things together with GitHub, teamwork with Tim to clean everything up
+
+1h: Team-Meeting -> discussing work of every member, planning time until presentation on Friday
+
+4h: Creative design of map, planning block logic (based on existing design), implementing changes
