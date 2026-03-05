@@ -7,3 +7,9 @@
 ### 04.03.2026
 
 3h: Cleaned up code, added event listener and itemType/itemTypeRepository, added logic to show icon and counter with max. Stack Size
+
+1h: Team sync
+
+### 05.03.2026
+
+1h: Cleaned up code, added game freeze while inventory open
