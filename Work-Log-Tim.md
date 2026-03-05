@@ -6,3 +6,9 @@
 
 ### 01.03.2026
 2h: Write a small camera script, hunting visual glitches
+
+### 04.03.2026
+4h: Create central project, create assets for block breaking animation
+
+### 05.03.2026
+3h: Finish Block breaking animation and experiment with unity prefabs and different reference models
