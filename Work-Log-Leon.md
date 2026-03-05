@@ -10,3 +10,6 @@
 1h: Team-Meeting -> discussing work of every member, planning time until presentation on Friday
 
 4h: Creative design of map, planning block logic (based on existing design), implementing changes
+
+### 05.03.2026
+2h: Increase map size (design), review Tim's code, refactor world generation logic
