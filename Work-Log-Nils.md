@@ -6,7 +6,11 @@
 
 ### 04.03.2026
 
-3h: Cleaned up code, added event listener and itemType/itemTypeRepository, added logic to show icon and counter with max. Stack Size
+2h: Cleaned up code
+
+1h: Added event listener and itemType/itemTypeRepository
+
+1h :Added logic to show icon and counter with max. Stack Size
 
 1h: Team sync
 
