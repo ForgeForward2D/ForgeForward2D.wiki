@@ -1,1 +1,27 @@
-test
+## 06.03.
+- jumping over walls
+   - maybe add jumping over smaller walls
+- mobs for farming (nein lass villagers nehmen was für enemies)
+- weather conditions like fog where you cant see the whole map so that would make it a bit harder to find stuff
+   - torch for more viewing distance
+   - craft sth like blitz in pokemon where you can then see the whole map?
+- Badges / Achievements for e.g. 1000 Wood
+- Diamond defender
+- upgradable tool like laserdrill
+   - man könnte auch so 2x2 enchantments hinzufügen (also dass man statt 1x1 2x2 abbauen kann)
+- base
+   - finde ich auch gut wir müssen nochmal über die vision vom game reden
+- mobs disturbing you from mining
+- food
+- mobs eating multiple resources to craft new loot e.g. eating iron and coal to drop steel when killed
+  - wie soll man das intuitiv machen? 
+- if mobs steal your items maybe one mob just steals you entirely? Just carries the player away
+- integrate tnt?
+- cross water somehow?
+   - bridge
+   - swim
+- maybe some mobs get a special ability when they are in possession of your loot (beeing faster -> harder to catch or when they steal your iron that they get armored)
+- armor for the player to protect against mobs
+- day-night cycle?
+- switching Environment Time Periods (like blood moon or Storm) that will effekt how mutch loot you can get from one ressource. (Example Blood moon increases Iron Drop rate) this would bring some dynamic in as: Oh its Blood Mood lets fast go mine iron
+- 
