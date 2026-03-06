@@ -7,3 +7,19 @@ From our rough ideas, we came to an actual plan and division of work for the fol
 On Wednesday, we met again, reviewed what was done so far, and discussed the todos until next Friday for the MVP presentation:
 
 ![todos1](https://github.com/user-attachments/assets/a01256f5-4aa8-4a72-bd63-ca4d31523cbd)
+
+# 06.03.2026
+In the last week, we could implement all the planned features except of the tool animation and the optional tasks.
+
+<img width="862" height="457" alt="Screenshot 2026-03-06 at 12 36 47" src="https://github.com/user-attachments/assets/5bb01d41-253c-4334-a207-91c2fa55a01e" />
+
+We recognized the limitations of GitHub x Unity as files get very large and a PR can have easily more than 60k lines of added code. This leads us to concentrate more on splitting the code, so that merge conflicts occur as seldom as possible. With the architecture thoughts from today, we will continue concentrating on keeping things separated.
+
+We could collect a lot of feedback that we sorted (out) and enriched with our own thoughts:
+
+![todos2](https://github.com/user-attachments/assets/260876c6-5717-4255-b714-d6397da79b71)
+
+For the next week, we plan on the following:
+
+![todos1](https://github.com/user-attachments/assets/f592eea6-3cd9-4791-8ea5-94f0fb186dca)
+
