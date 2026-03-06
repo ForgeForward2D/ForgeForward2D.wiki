@@ -13,3 +13,6 @@
 
 ### 05.03.2026
 2h: Increase map size (design), review Tim's code, refactor world generation logic
+
+### 06.03.2026
+1h: Preparation of Presentation, collecting and documenting further development of the game
