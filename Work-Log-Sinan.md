@@ -5,6 +5,6 @@
 1h: sync with team \
 2h: implement movement and break animations
 ### 07.03.2026
-4h: replace old animations with selfmade ones \
+4h: replace old animations with selfmade ones
 ### 08.03.2026
-4h: fix various bugs regarding new animations \
+4h: fix various bugs regarding new animations
