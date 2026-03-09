@@ -17,3 +17,11 @@
 ### 05.03.2026
 
 1h: Cleaned up code, added game freeze while inventory open
+
+### 07.03.2026
+
+1h: Added hotbar and function to hold tools
+
+### 08.03.2026
+
+2h: Added scrolling and key usage to hotbar aswell as starter tools and logic to only mine with correct tools
