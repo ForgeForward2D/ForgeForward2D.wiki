@@ -10,4 +10,4 @@
 4h: fix various bugs regarding new animations
 ### 10.03.2026
 1h: finishing touches to animations pr \
-1h: research and design of 3d character model for improved visuals
+2h: research and design of 3d character model for 3d animations
