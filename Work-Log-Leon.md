@@ -16,3 +16,6 @@
 
 ### 06.03.2026
 1h: Preparation of Presentation, collecting and documenting further development of the game
+
+### 10.03.2026
+1h: Review PRs #9 and #10, and help implementing changes in animations and toolbar.
