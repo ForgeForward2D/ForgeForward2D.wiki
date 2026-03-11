@@ -25,3 +25,11 @@
 ### 08.03.2026
 
 2h: Added scrolling and key usage to hotbar aswell as starter tools and logic to only mine with correct tools
+
+### 10.03.2026
+
+2h: Finished hotbar logic and merged it, added first work on achievements
+
+### 11.03.2026
+
+3h: work on achievements logic and UI for achievements
