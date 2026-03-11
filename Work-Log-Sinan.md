@@ -14,4 +14,4 @@
 ### 11.03.2026
 1h: create 3d animations \
 2h: integrate new 3d model and animations into game \
-1h: add tool prefabs for character to hold 
+2h: add tool prefabs for character to hold and logic that changes based on hotbar
