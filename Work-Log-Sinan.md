@@ -11,3 +11,7 @@
 ### 10.03.2026
 1h: finishing touches to animations pr \
 2h: research and design of 3d character model for 3d animations
+### 11.03.2026
+1h: create 3d animations
+2h: integrate new 3d model and animations into game
+1h: add tool prefabs for character to hold
