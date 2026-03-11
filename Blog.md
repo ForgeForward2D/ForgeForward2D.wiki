@@ -23,3 +23,8 @@ For the next week, we plan on the following:
 
 ![todos1](https://github.com/user-attachments/assets/f592eea6-3cd9-4791-8ea5-94f0fb186dca)
 
+# 11.03.2026
+Short mid-week-blog-article: We already implemented some of our features and more are in production: Tools are available and the logic works, blocks have loot tables, treasures are introduced in the game, and the player has a hotbar with tools now.
+
+But we experienced a significant issue: While merging, certain settings were lost and we could not identify what happened (we had empty commits, and our game broke. By reverting the empty commit, everything worked again.) After long confusion and research we found out that our git settings treated the `SampleScenery.unity` file as a binary leading to drops of one of the incoming changes into the merge-commit - SILENTLY, so no one recognized anything. From now on, we treat these kind of files as text again to get rid of these annoying problems. 
+
