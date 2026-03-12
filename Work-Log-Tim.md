@@ -12,3 +12,10 @@
 
 ### 05.03.2026
 3h: Finish Block breaking animation and experiment with unity prefabs and different reference models
+
+### 10.03.2026
+2h: Review pull requests and help with merging
+
+### 11.03.2026
+4h: Refine tool system, adapt block breaking and resolve various bugs
+
