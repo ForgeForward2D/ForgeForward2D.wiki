@@ -19,3 +19,13 @@
 
 ### 10.03.2026
 1h: Review PRs #9 and #10, and help implementing changes in animations and toolbar.
+
+### 11.03.2026
+1h: Review PRs, suggest changes, solve merge conflicts
+1h: Implement loot tables, add treasures
+2h: Draw architecture diagram: Draft together with Tim and implement it in typst
+1h: Project planning, preparation of tasks for week 3
+
+### 12.03.2026
+1h: Review PRs (animations take more time than expected)
+1h: Prepare architecture presentation
