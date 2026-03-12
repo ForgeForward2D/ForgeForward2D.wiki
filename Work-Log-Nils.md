@@ -33,3 +33,7 @@
 ### 11.03.2026
 
 3h: work on achievements logic and UI for achievements
+
+### 12.03.2026
+
+3h: added scrollbar, finished achievement logic and UI, bug fixxes, removed save achievement logic for now
