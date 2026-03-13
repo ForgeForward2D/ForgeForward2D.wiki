@@ -1,4 +1,4 @@
-# 27.03.2026
+# 27.03.2026 - Start
 This is our first blog entry. In today's lecture, we did a kickoff for the game. We found our group and sat together to brainstorm and define our game vision.
 From our rough ideas, we came to an actual plan and division of work for the following week.
 
@@ -8,7 +8,7 @@ On Wednesday, we met again, reviewed what was done so far, and discussed the tod
 
 ![todos1](https://github.com/user-attachments/assets/a01256f5-4aa8-4a72-bd63-ca4d31523cbd)
 
-# 06.03.2026
+# 06.03.2026 - Week 1
 In the last week, we could implement all the planned features except of the tool animation and the optional tasks.
 
 <img width="862" height="457" alt="Screenshot 2026-03-06 at 12 36 47" src="https://github.com/user-attachments/assets/5bb01d41-253c-4334-a207-91c2fa55a01e" />
