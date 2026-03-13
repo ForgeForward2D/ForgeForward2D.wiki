@@ -55,3 +55,6 @@ We discussed a lot about how to introduce addictive patterns into our game and h
 - mini icon in a corner of the UI on on how to interact with the targeted block (making it easier for starters -> Come and Try it)
 - loot boxes, random loot tables, treasures can be found hidden in sand
 - achievements
+
+### Todos for next week:
+![current_todos](https://github.com/user-attachments/assets/d4a37d98-54ad-4fc6-a089-453f33466bd4)
