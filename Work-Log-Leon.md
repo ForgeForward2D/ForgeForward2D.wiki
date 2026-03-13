@@ -29,3 +29,8 @@
 ### 12.03.2026
 1h: Review PRs (animations take more time than expected)
 1h: Prepare architecture presentation
+1h: Code Review
+
+### 13.03.2026
+1h: Code Review
+3h: PoC for automated code generation
