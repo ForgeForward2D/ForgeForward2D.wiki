@@ -40,3 +40,18 @@ We drew our current architecture and agreed to follow it, and only change (or ex
 In our work after our MVP-work, we recognized that preserving the structure and architecture we agreed on, is hard, and takes much more time than just producing features for an MVP. Our PR reviews for instance, took much longer and needed more iterations; Clear, frequent, and unambiguous communication became way more important.
 
 For these reasons, nearly half of our big features are still in the pipe (in review). Tools, a hotbar, and the 3D player animations are finished. Crafting table, new 3D tool animations, and achievements are prepared, but not finished and approved, yet.
+
+## Addictive Patterns
+We discussed a lot about how to introduce addictive patterns into our game and how to make our game play-worthy:
+
+### Target group
+*Explorer*
+
+### Things we already have (planned)
+- creating an initial point of interest: you see directly what the game is about with story, and previews on the later game
+- fast progression slowing down with progress made: exponential resource requirements
+
+### Things to do in the future
+- mini icon in a corner of the UI on on how to interact with the targeted block (making it easier for starters -> Come and Try it)
+- loot boxes, random loot tables, treasures can be found hidden in sand
+- achievements
