@@ -19,3 +19,5 @@
 ### 11.03.2026
 4h: Refine tool system, adapt block breaking and resolve various bugs
 
+### 12.03.2026
+6h: add crafting system
