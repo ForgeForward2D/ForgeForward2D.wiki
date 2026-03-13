@@ -52,7 +52,7 @@ We discussed a lot about how to introduce addictive patterns into our game and h
 - fast progression slowing down with progress made: exponential resource requirements
 
 ### Things to do in the future
-- mini icon in a corner of the UI on on how to interact with the targeted block (making it easier for starters -> Come and Try it)
+- mini icon in a corner of the UI on how to interact with the targeted block (making it easier for starters -> Come and Try it)
 - loot boxes, random loot tables, treasures can be found hidden in sand
 - achievements
 
