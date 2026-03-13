@@ -28,3 +28,15 @@ Short mid-week-blog-article: We already implemented some of our features and mor
 
 But we experienced a significant issue: While merging, certain settings were lost and we could not identify what happened (we had empty commits, and our game broke. By reverting the empty commit, everything worked again.) After long confusion and research we found out that our git settings treated the `SampleScenery.unity` file as a binary leading to drops of one of the incoming changes into the merge-commit - SILENTLY, so no one recognized anything. From now on, we treat these kind of files as text again to get rid of these annoying problems. 
 
+# 12.03.2026 - Week 2
+This week, our main focus was on architecture. While we had a lot of additional features to implement, every PR was reviewed with a special view on fitting into the existing architecture (and we will do this in future, but for now, we had to force us to "train" it ;)
+
+We drew our current architecture and agreed to follow it, and only change (or extend) if necessary:
+
+![architecture_diagram](https://github.com/user-attachments/assets/8bbcac75-4c92-4ea3-945f-aaffb8ebcc02)
+
+(e.g., PR 16 will extend this as it introduces replaceable items in the hand, so a playerhand controller is needed.)
+
+In our work after our MVP-work, we recognized that preserving the structure and architecture we agreed on, is hard, and takes much more time than just producing features for an MVP. Our PR reviews for instance, took much longer and needed more iterations; Clear, frequent, and unambiguous communication became way more important.
+
+For these reasons, nearly half of our big features are still in the pipe (in review). Tools, a hotbar, and the 3D player animations are finished. Crafting table, new 3D tool animations, and achievements are prepared, but not finished and approved, yet.
