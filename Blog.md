@@ -1,4 +1,4 @@
-# 27.03.2026 - Start
+# 27.03.2026 - Kickoff
 This is our first blog entry. In today's lecture, we did a kickoff for the game. We found our group and sat together to brainstorm and define our game vision.
 From our rough ideas, we came to an actual plan and division of work for the following week.
 
