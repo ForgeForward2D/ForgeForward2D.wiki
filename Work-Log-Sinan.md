@@ -17,3 +17,8 @@
 2h: add tool prefabs for character to hold and logic that changes based on hotbar state
 ### 12.03.2026
 2h: fix bugs and merge conflicts for new 3d animations
+### 14.03.2026
+2h: story
+### 15.03.2026
+1h: improve story \
+1h: review refactor pull request
