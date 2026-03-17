@@ -34,3 +34,6 @@
 ### 13.03.2026
 1h: Code Review
 3h: PoC for automated code generation
+
+### 15.03.2026
+2h: Code Review for big refactoring
