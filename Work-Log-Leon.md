@@ -5,10 +5,8 @@
 1h: Unity Tutorial, playing around a bit, learning session
 
 ### 04.03.2026
-1h: Putting things together with GitHub, teamwork with Tim to clean everything up
-
-1h: Team-Meeting -> discussing work of every member, planning time until presentation on Friday
-
+1h: Putting things together with GitHub, teamwork with Tim to clean everything up\
+1h: Team-Meeting -> discussing work of every member, planning time until presentation on Friday\
 4h: Creative design of map, planning block logic (based on existing design), implementing changes
 
 ### 05.03.2026
@@ -21,18 +19,18 @@
 1h: Review PRs #9 and #10, and help implementing changes in animations and toolbar.
 
 ### 11.03.2026
-1h: Review PRs, suggest changes, solve merge conflicts
-1h: Implement loot tables, add treasures
-2h: Draw architecture diagram: Draft together with Tim and implement it in typst
+1h: Review PRs, suggest changes, solve merge conflicts\
+1h: Implement loot tables, add treasures\
+2h: Draw architecture diagram: Draft together with Tim and implement it in typst\
 1h: Project planning, preparation of tasks for week 3
 
 ### 12.03.2026
-1h: Review PRs (animations take more time than expected)
-1h: Prepare architecture presentation
+1h: Review PRs (animations take more time than expected)\
+1h: Prepare architecture presentation\
 1h: Code Review
 
 ### 13.03.2026
-1h: Code Review
+1h: Code Review\
 3h: PoC for automated code generation
 
 ### 15.03.2026
