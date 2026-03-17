@@ -37,3 +37,19 @@
 ### 12.03.2026
 
 3h: added scrollbar, finished achievement logic and UI, bug fixxes, removed save achievement logic for now
+
+### 15.03.2026
+
+1h: Setup base mob system architecture and planned state logic
+
+1h: Created MobController with idle and wandering states, implemented tilemap-based movement checking
+
+### 16.03.2026
+
+2h: Created MobSpawner, implemented logic to find available spawn coordinates on the tilemap avoiding obstacled
+
+1h: Added delayed spawning routine and optimized list clearing for spawned mobs
+
+### 17.03.2026
+
+1h: Code cleanup on mob scripts, reviewed redundant component checks, testing mob spawning and wandering behaviors
