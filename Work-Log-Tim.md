@@ -21,3 +21,12 @@
 
 ### 12.03.2026
 6h: add crafting system
+
+## 14.03.2026
+5h: Start major refactoring of UI and referencing system
+
+## 15.03.2026
+5h: Finish refactoring
+
+## 18.03.2026
+2h: Review pull requests from for Mobs and World generation
