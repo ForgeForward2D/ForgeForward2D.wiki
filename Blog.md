@@ -58,3 +58,22 @@ We discussed a lot about how to introduce addictive patterns into our game and h
 
 ### Todos for next week:
 ![current_todos](https://github.com/user-attachments/assets/d4a37d98-54ad-4fc6-a089-453f33466bd4)
+
+# Big refactor
+In week 2, we had major issues with merge conflicts, mostly in our `SampleScene.unity`, a 10.000+ lines yaml file describing every object in our scene. That meant that virtually all commits modified this file in some way.
+When trying to merge them, there were many problems like duplicate ids and objects missing, which introduced many bugs that were hard to catch, especially if they were from someone else's feature. The only solution we found was just taking the scene.unity as it is on main and redoing all modifications you did to arrive at a consistent state.
+
+To tackle this problem, we decided that one of our team members would spend his time for the week to do a major refactor, where they could not only fix this, but also apply more of the architectural patterns we discussed the week prior.
+
+One solution that came to mind was putting everything in prefabs, Unity's version of a template. Referencing a prefab instead of defining the object can reduce the size of the `Scene.unity` down from 100+ lines to only a dozen. However, a major drawback is that now, you loose the ability to easily modify the objects in your scene and if you do, introduce two versions of each object, the prefab and the actual instance. This is why, after trying it out, we did not implement it for the project.
+
+The solution we landed on was splitting the scene into multiple subscene. While these are still large yamls, which are not ideal to merge, these splitted ones are much more manageable. We decided on 4 scenes: `Main.unity` (coordinator/game manager), `Player.unity` (Player, Camera, etc.), `World.unity` (Tilemaps) and `UI.unity` (UI canvases for inventory, crafting etc.).
+The downside is, that we had a lot of direct references, set in the unity inspector, to handle communication between all components across these 4 areas. This forced us too employ a heavily event driven architecture, which also had the upside of reducing a lot of the coupling for our cleaner architecture.
+
+## UI state machine
+![ui_states](https://github.com/user-attachments/assets/e8cf5821-ccee-4c7b-84ac-465215fe64cc)
+
+## New architecture
+![architecture_diagram](https://github.com/user-attachments/assets/6cf37b1d-fda3-4688-9ae5-6ffbab0a710f)
+
+
