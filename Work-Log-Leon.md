@@ -35,3 +35,10 @@
 
 ### 15.03.2026
 2h: Code Review for big refactoring
+
+### 18.03.2026
+4h: Implementing automatic world/level generation and portal logic
+
+### 19.03.2026
+1h: Drawing architecture diagram for big refactoring
+1h: Code review
