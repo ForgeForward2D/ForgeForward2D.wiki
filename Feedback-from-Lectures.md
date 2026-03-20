@@ -24,4 +24,10 @@
 - armor for the player to protect against mobs
 - day-night cycle?
 - switching Environment Time Periods (like blood moon or Storm) that will effekt how mutch loot you can get from one ressource. (Example Blood moon increases Iron Drop rate) this would bring some dynamic in as: Oh its Blood Mood lets fast go mine iron
+-----
+
+- it would be nice to get feedback what you got in the chest
+- Maybe as an idea you could build not only tools but also boats? Like with the portal you can use the boat to go to different worlds (danke matteo)
+- Maybe the water at the border of the level can be not accessible but the water inside can
+- You could add an tip popup to show the user the loot box
 - 
