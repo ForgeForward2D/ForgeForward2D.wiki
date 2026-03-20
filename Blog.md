@@ -76,4 +76,17 @@ The downside is, that we had a lot of direct references, set in the unity inspec
 ## New architecture
 ![architecture_diagram](https://github.com/user-attachments/assets/6cf37b1d-fda3-4688-9ae5-6ffbab0a710f)
 
+# 20.03.2026 - Week 3
+Last week, we concentrated on addictive patterns. Among our [big refactoring](#big-refactor) project as a remainder from week 2, all our tasks for this week were related to making our game more play-worthy, and keeping the player playing:
+- Treasures are hidden in clay blocks
+- Treasures all over the starter level make it easier for the player to make progress, and prevent boredom
+- Small icons in the right bottom corner indicate how to interact with certain blocks, making the game more beginner friendly motivating the player to **come and try it**
+- Small mushroom mobs (still without any function) run around the world bringing life into the world
+- Automatic world creation allows for generating huge worlds addressing the spirit of discovery inside the **explorers**
+- An extended progression system (especially in crafting recipe book) motivates the player to **come back**
 
+Furthermore, we designed a story line which we will follow in the next weeks to round out the game. All our following development will be directed into the direction of this vision: 
+
+<img width="3386" height="645" alt="Screenshot 2026-03-20 at 07 25 24" src="https://github.com/user-attachments/assets/c6f15c9f-85b9-4f56-ba10-e85fec6c3702" />
+
+<img width="1510" height="1307" alt="Screenshot 2026-03-20 at 07 26 02" src="https://github.com/user-attachments/assets/f068df89-e8ab-437e-ba94-34fad911afbd" />
