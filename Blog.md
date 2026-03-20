@@ -87,6 +87,6 @@ Last week, we concentrated on addictive patterns. Among our [big refactoring](#b
 
 Furthermore, we designed a story line which we will follow in the next weeks to round out the game. All our following development will be directed into the direction of this vision: 
 
-<img width="3386" height="645" alt="Screenshot 2026-03-20 at 07 25 24" src="https://github.com/user-attachments/assets/c6f15c9f-85b9-4f56-ba10-e85fec6c3702" />
+<img height="300" alt="Screenshot 2026-03-20 at 07 25 24" src="https://github.com/user-attachments/assets/c6f15c9f-85b9-4f56-ba10-e85fec6c3702" />
 
 <img width="1510" height="1307" alt="Screenshot 2026-03-20 at 07 26 02" src="https://github.com/user-attachments/assets/f068df89-e8ab-437e-ba94-34fad911afbd" />
