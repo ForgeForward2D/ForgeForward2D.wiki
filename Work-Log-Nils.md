@@ -53,3 +53,7 @@
 ### 17.03.2026
 
 1h: Code cleanup on mob scripts, reviewed redundant component checks, testing mob spawning and wandering behaviors
+
+### 19.03.2026
+
+2h: Add icon that shows if block is interactable and if block is mineable (with coloring hints)
