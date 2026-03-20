@@ -78,7 +78,7 @@ The downside is, that we had a lot of direct references, set in the unity inspec
 
 # 20.03.2026 - Week 3
 Last week, we concentrated on addictive patterns. Among our [big refactoring](#big-refactor) project as a remainder from week 2, all our tasks for this week were related to making our game more play-worthy, and keeping the player playing:
-- Treasures are hidden in clay blocks
+- Rare blocks are hidden in clay blocks
 - Treasures all over the starter level make it easier for the player to make progress, and prevent boredom
 - Small icons in the right bottom corner indicate how to interact with certain blocks, making the game more beginner friendly motivating the player to **come and try it**
 - Small mushroom mobs (still without any function) run around the world bringing life into the world
