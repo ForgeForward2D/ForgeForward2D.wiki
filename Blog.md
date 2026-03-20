@@ -90,3 +90,16 @@ Furthermore, we designed a story line which we will follow in the next weeks to 
 <img height="300" alt="Screenshot 2026-03-20 at 07 25 24" src="https://github.com/user-attachments/assets/c6f15c9f-85b9-4f56-ba10-e85fec6c3702" />
 
 <img width="1510" height="1307" alt="Screenshot 2026-03-20 at 07 26 02" src="https://github.com/user-attachments/assets/f068df89-e8ab-437e-ba94-34fad911afbd" />
+
+## Game analytics
+For game analytics, we plan to collect data on every:
+- block break
+- crafted item
+- tool usage
+- item collected
+- items lost due to mob steals
+- walking distance
+- pressed keys in combination with fired event (to get data on how often unbreakable blocks are targeted etc.)
+
+With these data, we get a comprehensive picture of the state the player was in when leaving the game. We can use these data to add additional achievements, and implement small tips for the player to advance.
+
