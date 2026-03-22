@@ -45,4 +45,8 @@
 3h: (almost) finish automatic world creation
 
 ### 20.03.2026
-1h: Blogging and demo preparation
+1h: Blogging and demo preparation\
+3h: Finish automatic world generation PR and implement anvil
+
+### 22.03.2026
+1h: Planning and anvil-PR work
