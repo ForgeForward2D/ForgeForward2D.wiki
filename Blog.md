@@ -103,3 +103,5 @@ For game analytics, we plan to collect data on every:
 
 With these data, we get a comprehensive picture of the state the player was in when leaving the game. We can use these data to add additional achievements, and implement small tips for the player to advance.
 
+## Planning for next week
+![current_todos](https://github.com/user-attachments/assets/06a05af0-e581-4bf4-b243-92f94b1f9223)
