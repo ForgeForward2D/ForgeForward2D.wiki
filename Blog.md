@@ -105,3 +105,12 @@ With these data, we get a comprehensive picture of the state the player was in w
 
 ## Planning for next week
 ![current_todos](https://github.com/user-attachments/assets/06a05af0-e581-4bf4-b243-92f94b1f9223)
+
+# 27.03.2026 - Week 4
+This week's focus lay on the implementation of analytics. We reimplemented our achievements system, and introduced a tracker. This tracker now collects all data on block breaks, crafting actions, interactions with blocks, item collects, ...
+
+We also introduced the following features:
+- mobs can chase the player
+- mobs can steal resources from the player if the player stays near them
+- NPCs with dialogue
+- new textures for portals, anvil, new achievements, new levels
