@@ -50,3 +50,14 @@
 
 ### 22.03.2026
 1h: Planning and anvil-PR work
+
+### 23.03.2026
+1h: Review and anvil-PR finish
+
+### 24.03.2026
+3h: work on different PRs
+
+### 25.03.2026
+1h: PR review\
+2h: Implementing mob stealing logic\
+1h: Planning for next week
