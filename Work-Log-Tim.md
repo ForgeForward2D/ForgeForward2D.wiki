@@ -30,3 +30,12 @@
 
 ## 18.03.2026
 2h: Review pull requests from for Mobs and World generation
+
+## 23.03.2026
+2h: Experiment with unity analytics
+
+## 24.03.2026
+5h: Implement Stats tracker and update achievements
+
+## 26.03.2026
+2h: Help debugging / review pull requests
