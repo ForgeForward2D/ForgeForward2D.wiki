@@ -114,3 +114,5 @@ We also introduced the following features:
 - mobs can steal resources from the player if the player stays near them
 - NPCs with dialogue
 - new textures for portals, anvil, new achievements, new levels
+
+For the next two weeks, we plan to round out our game. With the analytics we collect, some adjustments in the game logic will be made. Additionally, the story line will be finished (with complete dialogues with the NPCs), and some features for that we found no time in the last weeks will be introduced (e.g. customizable lighting/view distance per level).
