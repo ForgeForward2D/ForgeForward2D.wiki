@@ -57,3 +57,26 @@
 ### 19.03.2026
 
 2h: Add icon that shows if block is interactable and if block is mineable (with coloring hints)
+
+
+### 22.03.2026
+
+2h: Working on portal texture
+
+### 23.03.2026
+
+3h: add Portal, Anvil and Lootbox textures
+
+### 24.03.2026:
+
+3h: add logic to interact with new NPC Object (dialogues)
+
+### 25.03.2026:
+
+1h: code review with Tim
+
+### 26.03.2026:
+
+1h: implementation of code review
+
+1h: fix issues with NPC interaction logic, add "Talk" Info
