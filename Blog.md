@@ -116,3 +116,24 @@ We also introduced the following features:
 - new textures for portals, anvil, new achievements, new levels
 
 For the next two weeks, we plan to round out our game. With the analytics we collect, some adjustments in the game logic will be made. Additionally, the story line will be finished (with complete dialogues with the NPCs), and some features for that we found no time in the last weeks will be introduced (e.g. customizable lighting/view distance per level).
+
+Our new portal, anvil and npc (mushroom) textures:
+
+<img width="662" height="344" alt="Screenshot 2026-03-27 at 08 35 08" src="https://github.com/user-attachments/assets/c5e9b62a-a44b-46f7-83d7-f2558a147942" />
+
+The new mine level:
+
+<img width="851" height="480" alt="Screenshot 2026-03-27 at 08 37 44" src="https://github.com/user-attachments/assets/8fd6094e-b849-464d-b7cd-87029189ec5f" />
+
+We decided to add some analytics to our game and save them in a csv format. We record when the player reaches each achievement and the tracking data, the number of blocks broken, items receive etc.
+
+
+## Planning for the next two weeks
+
+![current_todos](https://github.com/user-attachments/assets/4b836a1d-d751-49b7-92bc-2ae31e8f1ff0)
+
+For the next two weeks, we will focus on polishing the game. The main changes will be properly balancing the tools and their crafting cost, adding more npcs and a story. There will also be a redesign of the central map.
+
+Besides this, there will be a focus on utilizing the analytic by conducting play tests, gaining insights and using these insights to improve our game.
+
+Finally, we will create the final presentation and refine our blog articles due to the course coming to an end.
