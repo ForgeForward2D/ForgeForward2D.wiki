@@ -80,3 +80,7 @@
 1h: implementation of code review
 
 1h: fix issues with NPC interaction logic, add "Talk" Info
+
+### 29.03.2026
+
+1.5h: rebalancing recipes and tools, testing the changes
