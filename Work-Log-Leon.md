@@ -61,3 +61,12 @@
 1h: PR review\
 2h: Implementing mob stealing logic\
 1h: Planning for next week
+
+### 26.03.2026
+2h: Planning, code reviews, play tests
+
+### 28.03.2026
+1h: Code review
+
+### 29.03.2026
+1h: Implement adjustable view distance
