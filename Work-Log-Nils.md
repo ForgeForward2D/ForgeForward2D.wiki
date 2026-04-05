@@ -84,3 +84,11 @@
 ### 29.03.2026
 
 1.5h: rebalancing recipes and tools, testing the changes
+
+### 04.04.2026
+
+2h: remove hammer, rebalance recipes
+
+### 05.04.2026:
+
+2h: change sword fromt tool to item, add to inventory, change code to work with new sword item, balance recipes
