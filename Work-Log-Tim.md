@@ -39,3 +39,10 @@
 
 ## 26.03.2026
 2h: Help debugging / review pull requests
+
+## 31.03.2026
+2h: Enhance debugging and resolve minor bugs encountered during internal playtesting
+
+## 02.04.2026
+2h: Continue play testing and resolving bugs and review a pr
+
