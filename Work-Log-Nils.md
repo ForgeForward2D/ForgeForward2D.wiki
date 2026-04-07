@@ -92,3 +92,7 @@
 ### 05.04.2026:
 
 2h: change sword fromt tool to item, add to inventory, change code to work with new sword item, balance recipes
+
+### 07.04.2026:
+
+2h: add starting dialogue which explains the navigation/key binds
