@@ -70,3 +70,12 @@
 
 ### 29.03.2026
 1h: Implement adjustable view distance
+
+### 06.04.2026
+1h: Review and Planning
+
+### 07.04.2026
+3h: Review, Planning for last days, Playtesting
+
+### 08.04.2026
+2h: Preparing Presentation
