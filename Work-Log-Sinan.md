@@ -22,3 +22,18 @@
 ### 15.03.2026
 1h: improve story \
 1h: review refactor pull request
+### 18.03.2026
+2h: deepmine design and some sapawn adjustments
+1h: review pull requests
+### 21.03.2026
+2h: design fairy and mob sprite
+### 22.03.2026
+4h: add logic that removes mob spawns when fairy is given a sword
+### 24.03.2026
+1h: review pull requests
+### 01.04.2026
+2h: redesign main island for new release
+### 02.04.2026
+2h: fix missing blocks and other problems with new island and merge pr
+## 07.04.2026
+2h: finalize deepmine balancing 
