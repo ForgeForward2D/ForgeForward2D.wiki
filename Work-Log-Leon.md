@@ -78,4 +78,8 @@
 3h: Review, Planning for last days, Playtesting
 
 ### 08.04.2026
-2h: Preparing Presentation
+2h: Preparing Presentation\
+2h: Architecture Diagram
+
+### 09.04.2026
+3h: Preparing Presentation
