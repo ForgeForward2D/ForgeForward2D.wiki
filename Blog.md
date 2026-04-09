@@ -137,3 +137,22 @@ For the next two weeks, we will focus on polishing the game. The main changes wi
 Besides this, there will be a focus on utilizing the analytic by conducting play tests, gaining insights and using these insights to improve our game.
 
 Finally, we will create the final presentation and refine our blog articles due to the course coming to an end.
+
+# 10.04.2026 - Weeks 5 & 6
+In our last 2 weeks, we slowed down the pace of implementing new features. The focus lay on fixing existing bugs and polishing our analytics.
+One of these bugs we fixed was the camera bug: Sometimes, when the player was at a certain position, there was a 1 pixel wide white stripe between 2 blocks. This can happen because of [](TODO). We fixed it by adding a 1 pixel border around every tile we use for blocks.
+Our analytics are collected with a tracker while the game is played and they are written into a CSV file when quitting. We collect blocks broken, tools used to break blocks, items collected, items crafted, portal usages, opening of certain UI pages (crafting, inventory, ...), and NPC interactions, as well as every achievement (with timestamp) as the achievement system is deeply intertwined with the tracker. For tracking reasons, it is also possible to create hidden achievements that don't get displayed for the player, but included into the tracking statistics.
+
+Among bugfixing and analytics, we also rounded out the game to have a story line and make it play-worthy: We added the final levels, added a starting- and end-NPC, and based on our findings revised and balanced the crafting recipes, fine-tuned some parameters such as the aggressiveness of mobs (how fast they steal resources) or the breaking speed of tools (e.g. for sand).
+
+Some impressions of the final game:
+
+<img width="528" height="332" alt="image" src="https://github.com/user-attachments/assets/f5cdc9be-9d56-41cf-9027-a9e3e6a6c27f" />
+
+<img width="528" height="331" alt="image" src="https://github.com/user-attachments/assets/52259f35-ee47-45ae-9457-7b5b88dc89bd" />
+
+<img width="528" height="331" alt="image" src="https://github.com/user-attachments/assets/00ff817f-2173-4787-9cc3-16e2cb455fab" />
+
+<img width="528" height="331" alt="image" src="https://github.com/user-attachments/assets/30512d89-4056-456e-a6e2-7f9d7253f741" />
+
+<img width="418" height="262" alt="image" src="https://github.com/user-attachments/assets/2c420559-fca8-4ec6-99ee-5a984e281187" />
