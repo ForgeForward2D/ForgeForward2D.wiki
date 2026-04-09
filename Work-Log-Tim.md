@@ -46,3 +46,13 @@
 ## 02.04.2026
 2h: Continue play testing and resolving bugs and review a pr
 
+## 07.04.2026
+3h: Add NPC and Mob Interactions to tracker and achievements
+
+## 08.04.2026
+2h: Build and publish the beta release, resolve bugs with apple quarantinig
+
+2h: Organize various playtesters, collect analytics.
+
+## 09.04.2026
+3h: Create analytic diagrams and presentation slides for analytics.
