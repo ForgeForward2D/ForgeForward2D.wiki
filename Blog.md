@@ -145,6 +145,14 @@ Our analytics are collected with a tracker while the game is played and they are
 
 Among bugfixing and analytics, we also rounded out the game to have a story line and make it play-worthy: We added the final levels, added a starting- and end-NPC, and based on our findings revised and balanced the crafting recipes, fine-tuned some parameters such as the aggressiveness of mobs (how fast they steal resources) or the breaking speed of tools (e.g. for sand).
 
+Here is a sample of the analytics we collected from our playtesters:
+
+<img width="406" height="924" alt="Screenshot 2026-04-10 at 08 45 14" src="https://github.com/user-attachments/assets/a579b5f2-a1d3-4d99-ac9f-1d6bdb7c8228" />
+
+<img width="400" height="316" alt="Screenshot 2026-04-10 at 08 46 23" src="https://github.com/user-attachments/assets/c5a770c0-f863-45e8-9e6b-2a942c9afbaf" />
+
+
+
 Some impressions of the final game:
 
 <img width="528" height="332" alt="image" src="https://github.com/user-attachments/assets/f5cdc9be-9d56-41cf-9027-a9e3e6a6c27f" />
